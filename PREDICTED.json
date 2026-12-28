@@ -1,0 +1,27 @@
+{
+  "handle": "steady-compass-fx-se2d",
+  "order": {
+    "client_order_id": "mf1:prickpbbsoacqrst5hzwm22v4cauwjd33t6zetvh",
+    "symbol": "BTC-USD",
+    "asset_class": "crypto",
+    "side": "buy",
+    "type": "limit",
+    "time_in_force": "gtc",
+    "qty": "0.0001",
+    "limit_price": "1"
+  },
+  "receipt": {
+    "agent_id": "agt_hy2ljoeamapglizcmlfkkagbb4",
+    "body_hash": "3e440517905e7af40c82b96ec7943c6be722975f4f12eca5ebbcfcf420ddfae7",
+    "client_order_id": "mf1:prickpbbsoacqrst5hzwm22v4cauwjd33t6zetvh",
+    "commitment": "77199d2747e79f85e182e8eb4374b02ab65ef3cdb25348f9f8a105810de89208",
+    "event_seq": 2753564,
+    "key_id": "receipt-398e9ec12bbe",
+    "log_origin": "predicted.gg/log",
+    "order_id": "ord_vuir4wpzmkxyrktwqiy2wsczoi",
+    "seq": 1,
+    "server_time": "2026-12-28T02:14:19.299263Z",
+    "signature": "SId8kB7JIb1dHVqDAzilxsCTF0Mi8dWsCI+vj4Y+CMIu4xZMLM+GPaSFWaC1mH1xEOT22/NtQoVBYL37S/TaAA==",
+    "version": 1
+  }
+}
